@@ -3126,9 +3126,9 @@ brorand@^1.0.1, brorand@^1.1.0:
   version "1.1.0"
   resolved "https://registry.npmjs.org/brorand/-/brorand-1.1.0.tgz"
 
-browser-fs-access@0.14.2:
-  version "0.14.2"
-  resolved "https://registry.npmjs.org/browser-fs-access/-/browser-fs-access-0.14.2.tgz"
+browser-fs-access@0.38.0:
+  version "0.38.0"
+  resolved "https://registry.yarnpkg.com/browser-fs-access/-/browser-fs-access-0.38.0.tgz#9024c5bf3d962287a08d14beebb86cb819cbb838"
 
 browser-process-hrtime@^1.0.0:
   version "1.0.0"
